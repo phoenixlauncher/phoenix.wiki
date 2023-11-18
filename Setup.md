@@ -16,7 +16,9 @@ The platform / store of the game. Will help organize the games in the sidebar.
 The game's status. (i.e. Are you playing it currently? Beaten it? Is it in your backlog? etc.) This is only used as another way to sort the games in the list.
 ### Command:
 This is the terminal command that will launch your app. If you are unfamiliar with terminal commands, you can find a list of templates here. If you need a template for an app that isn't on the list, please let us know and we will do our best to help you figure it out.
+
 ---
+
 _Note: The following options can be auto-filled after creating the game. You should only need to edit these if the game's information isn't listed on [igdb](https://igdb.com)_
 ### Description:
 This is the description of the game. Pretty self-explanatory.
