@@ -113,3 +113,20 @@ For example, this command opens Red Dead Revolver in AetherSX2 for me:
 ```
 Waiting for an xbox game to download...
 ```
+
+#### OpenEmu
+
+Note: Launching games in OpenEmu from Phoenix has some weird issues:
+- You will be unable to quit OpenEmu until you quit Phoenix
+- You may have to give Phoenix permission to monitor keyboard input
+- You may not be able to use certain cores. For example, I was unable to get the PSX core working
+
+Because of these issues, I would recommend using standalone emulators with Phoenix rather than OpenEmu, but if you still want to use it, here is the format to use:
+
+```
+/Applications/OpenEmu.app/Contents/MacOS/OpenEmu </Path/To/Rom/File>
+
+For example, this command opens Metroid: Zero Mission for me:
+
+/Applications/OpenEmu.app/Contents/MacOS/OpenEmu ~/Documents/Gaming/ROMs/GBA/Metroid\ -\ Zero\ Mission\ \(USA\).gba
+```
