@@ -105,5 +105,11 @@ For example, this command opens Metroid Prime Hunters in DeSuME for me:
 
 For example, this command opens Red Dead Revolver in AetherSX2 for me:
 
-/Applications/AetherSX2.app/Contents/MacOS/AetherSX2 "/Volumes/Crucial X6/Games/PS2/Red Dead Revolver/Red Dead Revolver.iso"
+/Applications/AetherSX2.app/Contents/MacOS/AetherSX2 "~/Documents/Gaming/ROMs/PS2/Red Dead Revolver/Red Dead Revolver.iso"
+```
+
+#### Xemu
+
+```
+Waiting for an xbox game to download...
 ```
