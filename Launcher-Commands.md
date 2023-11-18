@@ -1,6 +1,6 @@
 If you find yourself needing help with the launcher command for a game, check this list for the app you are using. Just replace any text enclosed in <> with the correct info and it should work! If the command you need isn't here, or if the command you find doesn't work properly, let us know and we will do our best to help you out!
 
-### App Store/Regular Mac games:
+### App Store/Regular Mac games
 
 ```
 open -a "<App Name>"
@@ -12,7 +12,7 @@ or
 open ~/Applications/<App Name>.app
 ```
 
-### Steam games:
+### Steam games
 
 Steam games are now automatically detected by Phoenix when they are in the default install location! But, on the off chance that you want to change it or need to enter it yourself, here's the format to use:
 
@@ -44,11 +44,11 @@ In some cases, the launcher may be stored inside a folder with the name of the b
 open ~/Applications/CrossOver/<Bottle Name>/<Game Name>.app
 ```
 
-### Emulated games:
+### Emulated games
 
 There isn't a set formula for emulated games, since the games are all run by different apps. Here is a list for all the emulators we've gotten working so far:
 
-#### Ryujinx:
+#### Ryujinx
 
 ```
 open /Applications/Ryujinx.app/Contents/MacOS/Ryujinx </Path/To/Rom/File>
@@ -58,7 +58,7 @@ For example, this command opens Metroid Dread for me:
 open /Applications/Ryujinx.app/Contents/MacOS/Ryujinx ~/Documents/Gaming/ROMs/Switch/Metroid\ Dread.nsp
 ```
 
-#### Cemu:
+#### Cemu
 
 ```
 /Applications/Cemu.app/Contents/MacOS/Cemu -g </Path/To/Rom/File>
@@ -68,7 +68,7 @@ For example, this command opens Space Game for me:
 /Applications/Cemu.app/Contents/MacOS/Cemu -g ~/Documents/Gaming/ROMs/WiiU/spacegame/space.elf
 ```
 
-#### Dolphin:
+#### Dolphin
 
 ```
 ~/Applications/Dolphin.app/Contents/MacOS/Dolphin </Path/To/Rom/File>
@@ -78,7 +78,7 @@ For example, this command opens Metroid Prime Trilogy for me:
 ~/Applications/Dolphin.app/Contents/MacOS/Dolphin ~/Documents/Gaming/ROMs/Wii/Metroid\ Prime\ Trilogy\ \(USA\).wbfs
 ```
 
-#### Citra:
+#### Citra
 
 ```
 /Applications/Citra/nightly/citra-qt.app/Contents/MacOS/citra-qt -g </Path/To/Rom/File> -f
@@ -98,7 +98,7 @@ For example, this command opens Metroid Prime Hunters in DeSuME for me:
 /Applications/DeSmuME.app/Contents/MacOS/DeSmuME ~/Documents/Gaming/ROMs/NDS/Metroid\ Prime\ Hunters.nds
 ```
 
-#### AetherSX2:
+#### AetherSX2
 
 ```
 /Applications/AetherSX2.app/Contents/MacOS/AetherSX2 "</Path/To/Rom/File>"
